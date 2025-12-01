@@ -1,0 +1,7 @@
+{
+  "name": "LexiTale",
+  "description": "An AI-powered immersive English learning platform. Master 5000+ words through context-rich stories and intelligent vocabulary tracking.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
